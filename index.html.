@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Personal Portfolio</h1>
+        <p>Welcome to my website!</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>Hello! I am a CSBS student.
+        I am interested in programming
+        and technology.</p>
+    </section>
+
+    <section>
+        <h2>My Skills</h2>
+        <p>C Programming</p>
+        <p>HTML and CSS</p>
+        <p>Communication</p>
+    </section>
+
+    <section>
+        <h2>My Goal</h2>
+        <p>To become a skilled software
+        professional.</p>
+    </section>
+
+    <footer>
+        <p>Thank you for visiting!</p>
+    </footer>
+
+</body>
+</html>
